@@ -1,8 +1,8 @@
 import React from "react";
 import Image from "next/image";
-import uwlogo from '../assets/uwlogo.png';
-import swedishlogo from '../assets/swedishlogo2.png';
-import snapologylogo from '../assets/snapologylogo.png';
+import uwlogo from '../../../public/assets/uwlogo.webp';
+import swedishlogo from '../../../public/assets/swedishlogo2.webp';
+import snapologylogo from '../../../public/assets/snapologylogo.webp';
 
 import {motion} from 'motion/react';
 
@@ -25,11 +25,11 @@ const item = {
 
 const Header = () => {
     return (
-        <div className= 'text-center xl:text-left lg:text-left pb-10 max-w-2xl break-words sm:mx-0'>
+        <div className= 'sm:text-left xl:text-left lg:text-left md:pb-10 lg:pb-10 xl:pb-10 max-w-2xl break-words sm:mx-0'>
             {/*<motion.ul variants={container} initial="hidden" animate="show">*/}
             {/*    <motion.li variants={item}>*/}
                     <h1
-                        className= ' text-black pt-5 '
+                        className= ' text-black md:pt-5 lg:pt-5 xl:pt-5'
                         // initial = {{y: 10, opacity: 0}}
                         // animate={{y: 0, opacity: 1}}
                         // transition={{duration: 0.3}}
@@ -52,37 +52,37 @@ const Header = () => {
                 <Image
                     src={uwlogo}
                     alt="UW logo"
-                    className="inline-block h-[1.5em] w-[1.5em] self-center rounded-sm"
+                    className="inline-block h-[1.25em] w-[1.25em] self-center rounded-sm"
                 />
             <a href={'https://www.uwb.edu/'} className={"font-medium text-neutral-600 hover:text-blue-600 transition-colors"}>
               University of Washington.
             </a>
           </span>{' '}
-                        Currently gaining physician shadowing experience during my freshman year of college.
+                        Currently gaining physician shadowing & research experience.
                     </p>
 
                     <br></br>
 
                     <p className="text-neutral-600 leading-relaxed max-w-2xl">
-                        Before that, I interned at {' '}
+                        Before that, I interned at {''}
                         <span className="inline-flex items-baseline gap-1.5">
                 <Image
                     src={swedishlogo}
                     alt="SwedishLogo"
-                    className="inline-block h-[1.5em] w-[1.5em] self-center rounded-sm"
+                    className="inline-block h-[1.25em] w-[1.25em] self-center rounded-sm"
                 />
             <a href={'https://www.swedish.org/'} className="font-medium text-neutral-600 hover:text-blue-500 transition-colors">
               Swedish Hospital
             </a>
           </span>
 
-                        {' '}in Seattle, developed apps & taught robotics at{' '}
+                        {' '}in Seattle, developed apps & taught robotics at {' '}
 
                         <span className="inline-flex items-baseline gap-1.5">
                 <Image
                     src={snapologylogo}
                     alt="SwedishLogo"
-                    className="inline-block h-[1.5em] w-[1.5em] self-center rounded-sm"
+                    className="inline-block h-[1.25em] w-[1.25em] self-center rounded-sm"
                 />
             <a href={'https://www.snapology.com/'} className="font-medium text-neutral-600 hover:text-blue-600 transition-colors">
               Snapology
@@ -90,6 +90,12 @@ const Header = () => {
           </span>
 
                         , worked on neuroscience research, and coached tennis.</p>
+
+            {/*<div className='pt-5'>*/}
+            {/*    */}
+
+            {/*</div>*/}
+
             {/*    </motion.li>*/}
             {/*</motion.ul>*/}
         </div>

@@ -25,11 +25,18 @@ const noto = Noto_Serif({
 
 
 export const metadata: Metadata = {
-  title: "Mihir Majgaonkar",
+  title: "mihir m.",
   description: "Personal portfolio",
   icons: {
     icon: 'src/app/favicon.ico',
   },
+};
+
+// export const viewport = { themeColor: "#F5F5F5" };
+
+export const viewport = {
+  viewportFit: "cover",
+  themeColor: "#F5F5F5",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

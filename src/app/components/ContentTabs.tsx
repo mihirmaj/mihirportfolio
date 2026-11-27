@@ -13,7 +13,8 @@ const ContentTabs = () => {
     const [activeTab, setActiveTab] = useState('Experience');
 
     return (
-        <div>
+        // bg-neutral-100 rounded-xl p-5 border-neutral-200 border-1
+        <div className="">
             <motion.div
 
                 className='flex gap-6 mb-10'>

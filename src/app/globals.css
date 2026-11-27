@@ -5,13 +5,29 @@
   font-family: Inter, serif;
 }
 
-html, body {
+html {
   background-color: #F5F5F5;
+  /*background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.3'/%3E%3C/svg%3E");*/
   font-size: 16px;
+  overscroll-behavior: none;
 }
 
+
+body:before,
+body:after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  height: 100lvh;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
+}
+body::before {top: 0;}
+body::after {bottom: 0;}
+
 h1 {
-  font-family: Inter, serif;
+  font-family: Inter, sans-serif;
   font-weight: 400;
   font-style: normal;
 }
@@ -19,6 +35,38 @@ h1 {
 .custom_font_line {
   font-family: Fraunces, serif;
 }
+
+/*html, body {*/
+/*  background-color: #F5F5F5;*/
+/*  font-size: 16px;*/
+/*}*/
+
+/*h1 {*/
+/*  font-family: Inter, serif;*/
+/*  font-weight: 400;*/
+/*  font-style: normal;*/
+/*}*/
+
+/*.custom_font_line {*/
+/*  font-family: Fraunces, serif;*/
+/*}*/
+
+/*body {*/
+/*  background-color: #F5F5F5; !* your actual background color *!*/
+/*  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.3'/%3E%3C/svg%3E");*/
+/*  background-attachment: fixed;*/
+/*}*/
+
+/*body::before {*/
+/*  content: "";*/
+/*  position: fixed;*/
+/*  inset: 0;*/
+/*  z-index: 25;*/
+/*  pointer-events: none; !* clicks pass through *!*/
+/*  opacity: 0.2;*/
+/*  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");*/
+/*  !*background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");*!*/
+/*}*/
 
 /*#location {*/
 /*  font-family: "Noto Serif", serif;*/

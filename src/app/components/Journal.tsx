@@ -34,6 +34,20 @@ const entries = [
         date: 'Sep 25, 2026',
         text: 'A Call With Jiwan Kaur Tib.',
         link: 'jiwan_call'
+    },
+
+    {
+        id: 6,
+        date: 'Oct 5, 2026',
+        text: 'Meeting with Dr. Majid Chalian.',
+        link: 'majid-meeting'
+    },
+
+    {
+        id: 7,
+        date: 'Oct 18, 2026',
+        text: 'How to Land Opportunities in Medicine.',
+        link: 'med-opportunities'
     }
 ].sort((a, b) => b.id - a.id);
 
@@ -44,7 +58,7 @@ const Journal = () => {
             animate= {{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1, duration: 0.3 }}
 
-            className= 'max-w-2xl '>
+            className= 'max-w-2xl rounded-xl p-5 bg-[#e3e3e3] border-neutral-200  shadow-sm'>
 
             <p className=' pb-5 text-neutral-600'>A small, personal journal where I reflect on my experiences and hone my craft as a writer.</p>
             {/*<Link href="/journal"></Link>*/}

@@ -11,7 +11,10 @@ import {motion} from 'motion/react';
 
 export default function Home() {
   return (
-    <div className=''>
+    <div className='min-h-screen'>
+        <div className="pointer-events-none fixed inset-x-0 top-0 -z-10 h-px bg-[#d9d9d9]" />
+        <div className="pointer-events-none fixed inset-x-0 bottom-0 -z-10 h-px bg-[#d9d9d9]" />
+
         <div className="flex justify-center pt-6">
             <Navbar></Navbar>
         </div>
@@ -21,13 +24,13 @@ export default function Home() {
             transition={{delay: 0.1, duration: 0.3}}
         >
             <motion.div
-                className="flex pt-30 px-10 sm:px-10 md:px-20 lg:px-60 xl:px-120"
+                className="flex pt-30 px-6 sm:px-10 md:px-20 lg:px-60 xl:px-140"
             >
                 <Header></Header>
             </motion.div>
 
             <motion.div
-                className="flex px-10 sm:px-10 md:px-20 lg:px-60 xl:px-120"
+                className="flex px-6 sm:px-50 md:px-10 lg:px-60 xl:px-140"
             >
                 <HeaderButtons></HeaderButtons>
             </motion.div>
@@ -46,7 +49,7 @@ export default function Home() {
             {/*</motion.div>*/}
 
             <motion.div
-                className="flex px-10 sm:px-10 md:px-20 lg:px-60 xl:px-120 pt-20"
+                className="flex px-6 sm:px-10 md:px-20 lg:px-60 xl:px-140 pt-20"
                 initial = {{ opacity: 0, y: 5}}
                 animate= {{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2, duration: 0.3 }}
