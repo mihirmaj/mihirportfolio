@@ -47,7 +47,7 @@ const Education = () => {
             animate= {{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1, duration: 0.3 }}
 
-            className= 'mih-h-screen max-w-2xl rounded-xl p-5 bg-[#e3e3e3] border-neutral-200  shadow-sm'>
+            className= 'mih-h-screen max-w-2xl rounded-xl p-5 bg-[#e5e1e1] border-neutral-300/50 border-1 shadow-sm'>
             {/*<p className='  pb-5 text-black'>Education</p>*/}
 
             {/*<p className='pb-10 text-neutral-600'>A quick review of my educational experiences, past and present.</p>*/}

@@ -88,7 +88,7 @@ const Experience = () => {
             initial = {{ opacity: 0, y: 5}}
             animate= {{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1, duration: 0.3 }}
-            className={'rounded-xl p-5 bg-[#e3e3e3] border-neutral-200  shadow-sm'}
+            className={'rounded-xl p-5 bg-[#e5e1e1] border-neutral-300/50 border-1 shadow-sm'}
         >
             <p className= 'hidden  text-neutral-600 pb-5 max-w-2xl'>A tour of the experiences that have shaped my career and resume, spanning many years and disciplines.</p>
             {experience.map((item) => (
