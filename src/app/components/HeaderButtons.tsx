@@ -12,7 +12,7 @@ const HeaderButtons = () => {
             <a
                 href={'mailto:mihir.majgaonkar@gmail.com'}
                 target='_blank'
-                className='hidden lg:block xl:block items-center gap-3 bg-[#e3e3e3] hover:bg-neutral-100 rounded-full font-medium text-sm text-neutral-600 transition-colors px-4 py-1.5 shadow-sm ring-1 ring-gray-200'>
+                className='hidden lg:block xl:block items-center gap-3 bg-[#dedede] hover:bg-neutral-100 rounded-full font-medium text-sm text-neutral-600 transition-colors px-4 py-1.5 shadow-sm ring-1 ring-gray-300/80'>
 
                 Email
             </a>
@@ -22,7 +22,7 @@ const HeaderButtons = () => {
             {/*</a>*/}
 
             <Link
-                className='hidden lg:block xl:block items-center gap-3 bg-[#e3e3e3] hover:bg-neutral-100 rounded-full font-medium text-sm text-neutral-600 transition-colors px-4 py-1.5 shadow-sm ring-1 ring-gray-200'
+                className='hidden lg:block xl:block items-center gap-3 bg-[#dedede] hover:bg-neutral-100 rounded-full font-medium text-sm text-neutral-600 transition-colors px-4 py-1.5 shadow-sm ring-1 ring-gray-300/80'
                 href={'/icons/Majgaonkar-resume.pdf'}
                 target='_blank'
             >
