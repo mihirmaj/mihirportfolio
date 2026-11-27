@@ -16,11 +16,19 @@ interface ExperienceItem {
 const experience: ExperienceItem[] = [
 
     {
+        company: 'Optum',
+        role: 'Orthopedics Shadow at',
+        date: 'Oct 2026 - Present',
+        icon: '/icons/optum_logo.webp',
+        description: 'Observing shoulder and elbow specialized procedures (standard & reverse shoulder replacements, radial head elbow replacements, advanced arthroscopic reconstruction of complex disorders, complex fracture)',
+    },
+
+    {
         company: 'SEAL Lab',
         role: 'Resarch Associate at',
         date: 'Oct 2026 - Present',
         icon: '/icons/uwicon.webp',
-        description: 'Undergraduate Researcher in the UW Sensors, Energy, Automation Lab (SEAL), researching novel plasma technologies (w/ biomedical applications) within SEAL\'s Biomedical Team and BioSensus Teams.'
+        description: 'Undergraduate Researcher in the UW Sensors, Energy, Automation Lab (SEAL), researching novel biomedical plasma technologies within SEAL\'s Biomedical Team and BioSensus Teams.'
 
     },
 
@@ -29,7 +37,7 @@ const experience: ExperienceItem[] = [
         role: 'Cardiology Shadow at',
         date: 'Sep 2026 - Present',
         icon: '/icons/wwmglogo.webp',
-        description: 'Clinical shadowing under Dr. Michael Chen. Shadowing at both WWMG\'s cardiology clinic in Everett and Providence Regional Medical Center in Everett. Shadowing clinic-rounding on clinic days + invasive/minimally invasive procedures on hospital days.'
+        description: 'Shadowing at both WWMG\'s cardiology clinic in Everett and Providence Regional Medical Center in Everett. Shadowing clinic-rounding on clinic days + invasive/minimally invasive procedures on hospital days.'
     },
 
     {
@@ -45,16 +53,16 @@ const experience: ExperienceItem[] = [
         role: 'Clinical Intern at',
         date: 'Jun 2024 - Sep 2025',
         icon: '/icons/swedishlogo2.webp',
-        description: 'Supported physicians and nurses within Acute Rehabilitation, Orthopedic Institute, and General Surgery wards. Monitored patient vitals, ambulated patients, and ensured patient safety. Mentored and trained new interns on all 3 floors. Accumulated over 165 hours over the 9-month program.',
+        description: 'Supported physicians and nurses within Acute Rehabilitation, Orthopedic Institute, and General Surgery wards. Mentored and trained new interns on all 3 floors. Accumulated over 165 hours over the 9-month program.',
     },
 
-    {
-        company: 'Sci-MI',
-        role: 'Student Researcher at',
-        date: 'Jun 2024 - Sep 2025',
-        icon: '/icons/scimilogo.webp',
-        description: 'Authored a paper on the effects of Zolpidem on memory consolidation with a mentor from the University of Washington. Collected data from over 18 references, created visual aides, and presented my work to a cohort of over 150 student researchers.',
-    }
+    // {
+    //     company: 'Sci-MI',
+    //     role: 'Student Researcher at',
+    //     date: 'Jun 2024 - Sep 2025',
+    //     icon: '/icons/scimilogo.webp',
+    //     description: 'Authored a paper on the effects of Zolpidem on memory consolidation with a mentor from the University of Washington. Collected data from over 18 references, created visual aides, and presented my work to a cohort of over 150 student researchers.',
+    // }
 
     // {
     //     company: 'South Asian Heart Foundation',
